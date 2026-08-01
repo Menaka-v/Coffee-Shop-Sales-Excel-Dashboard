@@ -1,11 +1,12 @@
-# Coffee-Shop-Sales-Excel-Dashboard
-Interactive Excel dashboard for analyzing Coffee Shop's sales performance.
-
 # Coffee Shop Sales Dashboard
+
+Interactive Excel dashboard for analyzing coffee shop sales performance.
+
+---
 
 ## Project Overview
 
-
+This project analyses the sales performance of a coffee shop to identify the monthly sales trend, customer purchase behaviour, and branch performance using Microsoft Excel.
 
 ---
 
@@ -39,14 +40,18 @@ The Wild Bears Café plans to expand its business and increase profitability. To
 - Pivot Tables
 - Pivot Charts
 - Slicers
-- Dashboard
 - Conditional Formatting
 
 ---
 
 ## Dashboard Features
 
-
+- Interactive dashboard with slicers
+- Monthly sales trend analysis
+- Category-wise sales performance
+- Store-wise sales analysis
+- Product performance analysis
+- Key Performance Indicators (KPIs)
 
 ---
 
@@ -73,22 +78,24 @@ The Wild Bears Café plans to expand its business and increase profitability. To
 
 ## Recommendations
 
-- Investigate the factors that contributed to the increase in sales after April to understand what helped improve business performance.
-- Give more attention to the lowest-performing products by introducing combo offers, free samples, or improving product visibility.
-- Ensure adequate staff, stock availability, and customer service during the peak business hour (10:00 AM).
-- Continue monitoring all three branches regularly to maintain consistent business performance.
-- Maintain sufficient stock for Barista Espresso to avoid stock shortages.
+- The sales were low in the first three months and started increasing from April. Finding the exact reason behind this increase will help the business continue the same strategy in the future and also avoid similar sales drops if possible.
+- The lowest-performing products are very low compared to the best-selling category. Giving more attention to these products by introducing combo offers, giving free samples for some time, or making the products more visible to customers may help increase their sales.
+- The busiest business hour in the café is 10:00 AM. During this time, having adequate staff, enough stock, and better customer service will help generate more revenue and improve customer satisfaction.
+- All three café branches are performing almost equally well. Maintaining the same level of performance across all branches and regularly monitoring them will help keep the business stable.
+- Coffee is the best-selling category, especially Barista Espresso. Maintaining adequate stock for this product and making sure it is always available will help avoid stock shortages and support future sales.
 
 ---
 
 ## Dashboard Screenshots
 
-(Add screenshots here later)
+
+
 
 ---
 
 ## Files Included
 
-- Excel Dashboard Workbook (.xlsx)
-- Dashboard Screenshots
-- README.md
+- Wild Bears Cafe Excel Dashboard.xlsx
+- Dashboard Screenshot
+- Analysis 1 Screenshot
+- Analysis 2 Screenshot
