@@ -88,8 +88,21 @@ The Wild Bears Café plans to expand its business and increase profitability. To
 
 ## Dashboard Screenshots
 
+### Dashboard
 
+![Dashboard](DASHBOARD.png)
 
+---
+
+### Analysis 1
+
+![Analysis 1](ANALYSIS%201.png)
+
+---
+
+### Analysis 2
+
+![Analysis 2](ANALYSIS%202.png)
 
 ---
 
