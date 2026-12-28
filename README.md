@@ -1,6 +1,6 @@
 # Coffee Shop Sales Dashboard
 
-An Excel-based sales analysis project focused on exploring coffee shop performance through interactive dashboards. Includes KPI tracking, monthly sales trends, product category analysis, customer ratings, and top-performing cities using Pivot Tables, Power Query, and Excel functions.
+Interactive Excel dashboard for analyzing coffee shop sales performance using Microsoft Excel.
 
 ---
 
